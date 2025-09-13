@@ -1,0 +1,15 @@
+data/
+results/
+*csv
+# 忽略表格文件
+*.csv
+*.xlsx
+*.xls
+*.tsv
+
+# 忽略图片文件
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
