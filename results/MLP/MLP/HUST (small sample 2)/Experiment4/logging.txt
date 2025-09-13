@@ -1,0 +1,44 @@
+data path:
+['data/HUST data/1-1.csv', 'data/HUST data/1-2.csv']
+data path:
+['data/HUST data/1-4.csv', 'data/HUST data/1-8.csv', 'data/HUST data/10-4.csv', 'data/HUST data/10-8.csv', 'data/HUST data/2-4.csv', 'data/HUST data/2-8.csv', 'data/HUST data/3-4.csv', 'data/HUST data/3-8.csv', 'data/HUST data/4-4.csv', 'data/HUST data/4-8.csv', 'data/HUST data/5-4.csv', 'data/HUST data/5-7.csv', 'data/HUST data/6-4.csv', 'data/HUST data/6-8.csv', 'data/HUST data/7-4.csv', 'data/HUST data/7-8.csv', 'data/HUST data/8-4.csv', 'data/HUST data/8-8.csv', 'data/HUST data/9-4.csv', 'data/HUST data/9-8.csv']
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:001, data loss:0.334264
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:001, data loss:0.033780
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:002, data loss:0.081828
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:002, data loss:0.028367
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:003, data loss:0.041812
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:003, data loss:0.015554
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:004, data loss:0.028906
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:004, data loss:0.007018
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:005, data loss:0.020490
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:005, data loss:0.003879
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:006, data loss:0.014268
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:006, data loss:0.003281
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:007, data loss:0.011716
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:007, data loss:0.002285
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:008, data loss:0.008165
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:008, data loss:0.002226
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:009, data loss:0.006503
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:009, data loss:0.001442
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:010, data loss:0.004791
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:010, data loss:0.001586
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:011, data loss:0.003672
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:011, data loss:0.001558
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:012, data loss:0.003227
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:012, data loss:0.001586
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:013, data loss:0.002851
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:013, data loss:0.002245
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:014, data loss:0.002600
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:014, data loss:0.001672
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:015, data loss:0.002399
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:015, data loss:0.001533
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:016, data loss:0.002289
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:016, data loss:0.001836
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:017, data loss:0.002111
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:017, data loss:0.002085
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:018, data loss:0.002126
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:018, data loss:0.001605
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:019, data loss:0.002130
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:019, data loss:0.001526
+2023-07-10 16:45 - function:train_one_epoch - INFO - [Train] epoch:020, data loss:0.002067
+2023-07-10 16:45 - function:valid - INFO - [Valid] epoch:020, data loss:0.001780

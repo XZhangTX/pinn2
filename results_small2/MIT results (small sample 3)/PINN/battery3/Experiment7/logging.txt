@@ -1,0 +1,1429 @@
+data path:
+['data/MIT data\\2017-05-12\\2017-05-12_battery-1.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-11.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-12.csv']
+data path:
+['data/MIT data\\2017-05-12\\2017-05-12_battery-10.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-15.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-20.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-25.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-30.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-35.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-40.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-45.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-5.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-15.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-20.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-25.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-30.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-35.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-40.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-45.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-5.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-10.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-15.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-25.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-30.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-40.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-45.csv']
+2025-05-26 17:44 - function:_save_args - INFO - Args:
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	model:PINN
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	dataset:MIT
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	xjtu_batch:2C
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	in_same_batch:True
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	tju_batch:0
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	tju_train_batch:-1
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	tju_test_batch:-1
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	epochs:200
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	early_stop:20
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	warmup_lr:0.002
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	lr:0.01
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	final_lr:0.0002
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	lr_F:0.001
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	u_layers_num:3
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	u_hidden_dim:60
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	F_layers_num:3
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	alpha:1
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	beta:0.02
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	save_folder:results_small2/MIT results (small sample 3)/PINN/battery3/Experiment7
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	log_dir:logging.txt
+2025-05-26 17:44 - function:_save_args - CRITICAL - 	batch_size:128
+2025-05-26 17:44 - function:Train - INFO - [Train] epoch:1, lr:0.002000, total loss:0.201265
+2025-05-26 17:44 - function:Train - INFO - [Valid] epoch:1, MSE: 0.016430795192718506
+2025-05-26 17:44 - function:Train - INFO - [Test] MSE: 0.02857355, MAE: 0.124831, MAPE: 0.204573, RMSE: 0.169037
+2025-05-26 17:44 - function:Train - INFO - [Train] epoch:2, lr:0.002276, total loss:0.017768
+2025-05-26 17:44 - function:Train - INFO - [Valid] epoch:2, MSE: 0.001762086059898138
+2025-05-26 17:44 - function:Train - INFO - [Test] MSE: 0.00702521, MAE: 0.056875, MAPE: 0.071995, RMSE: 0.083817
+2025-05-26 17:44 - function:Train - INFO - [Train] epoch:3, lr:0.002552, total loss:0.009608
+2025-05-26 17:44 - function:Train - INFO - [Valid] epoch:3, MSE: 0.0005808983114548028
+2025-05-26 17:44 - function:Train - INFO - [Test] MSE: 0.00365191, MAE: 0.034046, MAPE: 0.041693, RMSE: 0.060431
+2025-05-26 17:44 - function:Train - INFO - [Train] epoch:4, lr:0.002828, total loss:0.007042
+2025-05-26 17:44 - function:Train - INFO - [Valid] epoch:4, MSE: 0.0004312626551836729
+2025-05-26 17:44 - function:Train - INFO - [Test] MSE: 0.00272392, MAE: 0.029471, MAPE: 0.035345, RMSE: 0.052191
+2025-05-26 17:44 - function:Train - INFO - [Train] epoch:5, lr:0.003103, total loss:0.005701
+2025-05-26 17:44 - function:Train - INFO - [Valid] epoch:5, MSE: 0.0003359043039381504
+2025-05-26 17:44 - function:Train - INFO - [Test] MSE: 0.00191890, MAE: 0.024163, MAPE: 0.028530, RMSE: 0.043805
+2025-05-26 17:44 - function:Train - INFO - [Train] epoch:6, lr:0.003379, total loss:0.004936
+2025-05-26 17:44 - function:Train - INFO - [Valid] epoch:6, MSE: 0.00044729444198310375
+2025-05-26 17:44 - function:Train - INFO - [Train] epoch:7, lr:0.003655, total loss:0.004427
+2025-05-26 17:44 - function:Train - INFO - [Valid] epoch:7, MSE: 0.00019547446572687477
+2025-05-26 17:44 - function:Train - INFO - [Test] MSE: 0.00110524, MAE: 0.017894, MAPE: 0.020521, RMSE: 0.033245
+2025-05-26 17:44 - function:Train - INFO - [Train] epoch:8, lr:0.003931, total loss:0.003941
+2025-05-26 17:44 - function:Train - INFO - [Valid] epoch:8, MSE: 0.00018659459601622075
+2025-05-26 17:44 - function:Train - INFO - [Test] MSE: 0.00096010, MAE: 0.017180, MAPE: 0.019525, RMSE: 0.030986
+2025-05-26 17:44 - function:Train - INFO - [Train] epoch:9, lr:0.004207, total loss:0.003456
+2025-05-26 17:44 - function:Train - INFO - [Valid] epoch:9, MSE: 0.00020258287258911878
+2025-05-26 17:44 - function:Train - INFO - [Train] epoch:10, lr:0.004483, total loss:0.003103
+2025-05-26 17:44 - function:Train - INFO - [Valid] epoch:10, MSE: 0.00019083220104221255
+2025-05-26 17:44 - function:Train - INFO - [Train] epoch:11, lr:0.004759, total loss:0.002619
+2025-05-26 17:44 - function:Train - INFO - [Valid] epoch:11, MSE: 0.00018784670101013035
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:12, lr:0.005034, total loss:0.002257
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:12, MSE: 0.00011683513002935797
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00038384, MAE: 0.013228, MAPE: 0.014316, RMSE: 0.019592
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:13, lr:0.005310, total loss:0.001829
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:13, MSE: 9.955118730431423e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00033859, MAE: 0.013079, MAPE: 0.014109, RMSE: 0.018401
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:14, lr:0.005586, total loss:0.001544
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:14, MSE: 9.689018042990938e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00023946, MAE: 0.010902, MAPE: 0.011656, RMSE: 0.015475
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:15, lr:0.005862, total loss:0.001254
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:15, MSE: 0.00023020592925604433
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:16, lr:0.006138, total loss:0.001004
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:16, MSE: 9.740176756167784e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:17, lr:0.006414, total loss:0.000715
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:17, MSE: 8.051329496083781e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00025118, MAE: 0.013186, MAPE: 0.013993, RMSE: 0.015849
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:18, lr:0.006690, total loss:0.000543
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:18, MSE: 7.888727122917771e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00019183, MAE: 0.010745, MAPE: 0.011374, RMSE: 0.013850
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:19, lr:0.006966, total loss:0.000430
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:19, MSE: 8.053967758314684e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:20, lr:0.007241, total loss:0.000290
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:20, MSE: 6.387272878782824e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00023979, MAE: 0.012917, MAPE: 0.013678, RMSE: 0.015485
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:21, lr:0.007517, total loss:0.000236
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:21, MSE: 6.208752893144265e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00024729, MAE: 0.013506, MAPE: 0.014312, RMSE: 0.015726
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:22, lr:0.007793, total loss:0.000194
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:22, MSE: 5.586693805526011e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00026841, MAE: 0.014240, MAPE: 0.015082, RMSE: 0.016383
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:23, lr:0.008069, total loss:0.000175
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:23, MSE: 5.563275408349e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00023783, MAE: 0.013185, MAPE: 0.013962, RMSE: 0.015422
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:24, lr:0.008345, total loss:0.000150
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:24, MSE: 5.639435403281823e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:25, lr:0.008621, total loss:0.000142
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:25, MSE: 4.85348682559561e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00025505, MAE: 0.013732, MAPE: 0.014562, RMSE: 0.015970
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:26, lr:0.008897, total loss:0.000130
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:26, MSE: 4.7905617975629866e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00025848, MAE: 0.013709, MAPE: 0.014572, RMSE: 0.016077
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:27, lr:0.009172, total loss:0.000122
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:27, MSE: 4.912344957119785e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:28, lr:0.009448, total loss:0.000114
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:28, MSE: 5.342221993487328e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:29, lr:0.009724, total loss:0.000117
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:29, MSE: 4.216136585455388e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00029635, MAE: 0.014723, MAPE: 0.015713, RMSE: 0.017215
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:30, lr:0.010000, total loss:0.000107
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:30, MSE: 3.983359056292102e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00028245, MAE: 0.014178, MAPE: 0.015132, RMSE: 0.016806
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:31, lr:0.010000, total loss:0.000103
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:31, MSE: 4.458287367015146e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:32, lr:0.009999, total loss:0.000101
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:32, MSE: 4.066172186867334e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:33, lr:0.009997, total loss:0.000097
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:33, MSE: 4.221062772558071e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:34, lr:0.009992, total loss:0.000095
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:34, MSE: 5.270335168461315e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:35, lr:0.009987, total loss:0.000094
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:35, MSE: 3.597964678192511e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00029292, MAE: 0.013733, MAPE: 0.014723, RMSE: 0.017115
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:36, lr:0.009979, total loss:0.000093
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:36, MSE: 4.0967384848045185e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:37, lr:0.009970, total loss:0.000090
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:37, MSE: 4.728894418803975e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:38, lr:0.009959, total loss:0.000092
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:38, MSE: 3.682049282360822e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:39, lr:0.009947, total loss:0.000085
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:39, MSE: 3.725762871908955e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:40, lr:0.009932, total loss:0.000081
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:40, MSE: 4.278965570847504e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:41, lr:0.009917, total loss:0.000083
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:41, MSE: 4.004872607765719e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:42, lr:0.009899, total loss:0.000081
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:42, MSE: 3.690905941766687e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:43, lr:0.009880, total loss:0.000078
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:43, MSE: 4.0349401388084516e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:44, lr:0.009859, total loss:0.000081
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:44, MSE: 3.458900755504146e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00033058, MAE: 0.014353, MAPE: 0.015434, RMSE: 0.018182
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:45, lr:0.009837, total loss:0.000079
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:45, MSE: 3.868400017381646e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:46, lr:0.009813, total loss:0.000077
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:46, MSE: 4.687478576670401e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:47, lr:0.009787, total loss:0.000077
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:47, MSE: 3.675072002806701e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:48, lr:0.009760, total loss:0.000072
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:48, MSE: 3.4273765777470544e-05
+2025-05-26 17:45 - function:Train - INFO - [Test] MSE: 0.00033986, MAE: 0.014614, MAPE: 0.015743, RMSE: 0.018435
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:49, lr:0.009731, total loss:0.000072
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:49, MSE: 4.1355175198987126e-05
+2025-05-26 17:45 - function:Train - INFO - [Train] epoch:50, lr:0.009701, total loss:0.000076
+2025-05-26 17:45 - function:Train - INFO - [Valid] epoch:50, MSE: 3.647107951110229e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:51, lr:0.009669, total loss:0.000068
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:51, MSE: 3.17949743475765e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00033128, MAE: 0.013935, MAPE: 0.015032, RMSE: 0.018201
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:52, lr:0.009636, total loss:0.000071
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:52, MSE: 3.210993963875808e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:53, lr:0.009601, total loss:0.000070
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:53, MSE: 3.1592557206749916e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00034360, MAE: 0.014143, MAPE: 0.015279, RMSE: 0.018537
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:54, lr:0.009564, total loss:0.000069
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:54, MSE: 3.1854633562033996e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:55, lr:0.009526, total loss:0.000070
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:55, MSE: 3.198467311449349e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:56, lr:0.009486, total loss:0.000066
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:56, MSE: 3.404784729355015e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:57, lr:0.009445, total loss:0.000070
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:57, MSE: 3.832758011412807e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:58, lr:0.009403, total loss:0.000071
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:58, MSE: 3.510466558509506e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:59, lr:0.009359, total loss:0.000068
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:59, MSE: 3.6964651371818036e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:60, lr:0.009313, total loss:0.000065
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:60, MSE: 3.1536106689600274e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00030484, MAE: 0.013742, MAPE: 0.014760, RMSE: 0.017460
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:61, lr:0.009266, total loss:0.000062
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:61, MSE: 3.043507422262337e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00031642, MAE: 0.013851, MAPE: 0.014910, RMSE: 0.017788
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:62, lr:0.009218, total loss:0.000061
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:62, MSE: 3.1342879083240405e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:63, lr:0.009168, total loss:0.000064
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:63, MSE: 3.2039028155850247e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:64, lr:0.009117, total loss:0.000061
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:64, MSE: 3.0056520699872635e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00032755, MAE: 0.014048, MAPE: 0.015147, RMSE: 0.018098
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:65, lr:0.009064, total loss:0.000063
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:65, MSE: 3.462642052909359e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:66, lr:0.009010, total loss:0.000060
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:66, MSE: 3.2526542781852186e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:67, lr:0.008955, total loss:0.000061
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:67, MSE: 3.085264324909076e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:68, lr:0.008898, total loss:0.000060
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:68, MSE: 4.060322680743411e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:69, lr:0.008841, total loss:0.000061
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:69, MSE: 3.258130163885653e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:70, lr:0.008782, total loss:0.000058
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:70, MSE: 2.9657448976649903e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00031513, MAE: 0.013963, MAPE: 0.015020, RMSE: 0.017752
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:71, lr:0.008721, total loss:0.000060
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:71, MSE: 2.971020330733154e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:72, lr:0.008660, total loss:0.000055
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:72, MSE: 2.9451295631588437e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00031533, MAE: 0.014351, MAPE: 0.015399, RMSE: 0.017758
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:73, lr:0.008597, total loss:0.000057
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:73, MSE: 3.2519787055207416e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:74, lr:0.008533, total loss:0.000057
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:74, MSE: 3.1379378924611956e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:75, lr:0.008467, total loss:0.000057
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:75, MSE: 3.6756387999048457e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:76, lr:0.008401, total loss:0.000059
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:76, MSE: 3.0439980037044734e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:77, lr:0.008334, total loss:0.000059
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:77, MSE: 3.094071871601045e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:78, lr:0.008265, total loss:0.000054
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:78, MSE: 2.8607199055841193e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00030348, MAE: 0.014128, MAPE: 0.015140, RMSE: 0.017421
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:79, lr:0.008195, total loss:0.000052
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:79, MSE: 2.9861230359529145e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:80, lr:0.008125, total loss:0.000056
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:80, MSE: 2.902286905737128e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:81, lr:0.008053, total loss:0.000057
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:81, MSE: 4.7719058784423396e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:82, lr:0.007980, total loss:0.000055
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:82, MSE: 2.8558646590681747e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00030391, MAE: 0.014282, MAPE: 0.015293, RMSE: 0.017433
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:83, lr:0.007906, total loss:0.000052
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:83, MSE: 2.7984413463855162e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00028492, MAE: 0.013692, MAPE: 0.014651, RMSE: 0.016880
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:84, lr:0.007832, total loss:0.000051
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:84, MSE: 2.9639642889378592e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:85, lr:0.007756, total loss:0.000054
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:85, MSE: 3.10401628667023e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:86, lr:0.007680, total loss:0.000056
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:86, MSE: 4.0282080590259284e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:87, lr:0.007602, total loss:0.000054
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:87, MSE: 2.7893600417883135e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00028713, MAE: 0.013837, MAPE: 0.014811, RMSE: 0.016945
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:88, lr:0.007524, total loss:0.000053
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:88, MSE: 2.7750138542614877e-05
+2025-05-26 17:46 - function:Train - INFO - [Test] MSE: 0.00027853, MAE: 0.013572, MAPE: 0.014525, RMSE: 0.016689
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:89, lr:0.007445, total loss:0.000051
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:89, MSE: 3.0446029995800927e-05
+2025-05-26 17:46 - function:Train - INFO - [Train] epoch:90, lr:0.007365, total loss:0.000051
+2025-05-26 17:46 - function:Train - INFO - [Valid] epoch:90, MSE: 2.780930299195461e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:91, lr:0.007284, total loss:0.000049
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:91, MSE: 3.2772484701126814e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:92, lr:0.007203, total loss:0.000049
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:92, MSE: 2.8504264264483936e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:93, lr:0.007121, total loss:0.000051
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:93, MSE: 3.4535027225501835e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:94, lr:0.007038, total loss:0.000050
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:94, MSE: 2.729187508521136e-05
+2025-05-26 17:47 - function:Train - INFO - [Test] MSE: 0.00028864, MAE: 0.014015, MAPE: 0.014994, RMSE: 0.016990
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:95, lr:0.006954, total loss:0.000051
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:95, MSE: 2.711537126742769e-05
+2025-05-26 17:47 - function:Train - INFO - [Test] MSE: 0.00026807, MAE: 0.013578, MAPE: 0.014490, RMSE: 0.016373
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:96, lr:0.006870, total loss:0.000049
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:96, MSE: 2.7189535103389062e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:97, lr:0.006785, total loss:0.000048
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:97, MSE: 2.9059641747153364e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:98, lr:0.006700, total loss:0.000049
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:98, MSE: 3.133076097583398e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:99, lr:0.006614, total loss:0.000049
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:99, MSE: 2.710592707444448e-05
+2025-05-26 17:47 - function:Train - INFO - [Test] MSE: 0.00028660, MAE: 0.014047, MAPE: 0.015014, RMSE: 0.016929
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:100, lr:0.006528, total loss:0.000047
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:100, MSE: 2.8506987291621044e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:101, lr:0.006441, total loss:0.000048
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:101, MSE: 3.124899012618698e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:102, lr:0.006354, total loss:0.000048
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:102, MSE: 2.8596241463674232e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:103, lr:0.006266, total loss:0.000048
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:103, MSE: 2.9599794288515113e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:104, lr:0.006178, total loss:0.000048
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:104, MSE: 2.816108099068515e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:105, lr:0.006089, total loss:0.000045
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:105, MSE: 3.2784741051727906e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:106, lr:0.006000, total loss:0.000049
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:106, MSE: 2.624073385959491e-05
+2025-05-26 17:47 - function:Train - INFO - [Test] MSE: 0.00026605, MAE: 0.013730, MAPE: 0.014627, RMSE: 0.016311
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:107, lr:0.005911, total loss:0.000047
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:107, MSE: 3.101814945694059e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:108, lr:0.005822, total loss:0.000046
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:108, MSE: 2.549504097260069e-05
+2025-05-26 17:47 - function:Train - INFO - [Test] MSE: 0.00026184, MAE: 0.013468, MAPE: 0.014352, RMSE: 0.016182
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:109, lr:0.005732, total loss:0.000046
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:109, MSE: 2.5921137421391904e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:110, lr:0.005642, total loss:0.000045
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:110, MSE: 2.741068965406157e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:111, lr:0.005552, total loss:0.000047
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:111, MSE: 2.578191924840212e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:112, lr:0.005462, total loss:0.000045
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:112, MSE: 2.610206138342619e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:113, lr:0.005372, total loss:0.000045
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:113, MSE: 2.563762063800823e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:114, lr:0.005281, total loss:0.000044
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:114, MSE: 2.6215713660349138e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:115, lr:0.005191, total loss:0.000046
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:115, MSE: 2.5899054890032858e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:116, lr:0.005100, total loss:0.000045
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:116, MSE: 2.797127490339335e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:117, lr:0.005009, total loss:0.000045
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:117, MSE: 2.8027177904732525e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:118, lr:0.004919, total loss:0.000045
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:118, MSE: 2.782932460831944e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:119, lr:0.004828, total loss:0.000042
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:119, MSE: 2.5313891455880366e-05
+2025-05-26 17:47 - function:Train - INFO - [Test] MSE: 0.00027787, MAE: 0.014047, MAPE: 0.014977, RMSE: 0.016669
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:120, lr:0.004738, total loss:0.000044
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:120, MSE: 2.6184490707237273e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:121, lr:0.004648, total loss:0.000042
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:121, MSE: 2.57840638369089e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:122, lr:0.004558, total loss:0.000041
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:122, MSE: 2.511482307454571e-05
+2025-05-26 17:47 - function:Train - INFO - [Test] MSE: 0.00025593, MAE: 0.013463, MAPE: 0.014334, RMSE: 0.015998
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:123, lr:0.004468, total loss:0.000041
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:123, MSE: 2.5035807993845083e-05
+2025-05-26 17:47 - function:Train - INFO - [Test] MSE: 0.00025298, MAE: 0.013388, MAPE: 0.014236, RMSE: 0.015905
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:124, lr:0.004378, total loss:0.000043
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:124, MSE: 2.6406160031910986e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:125, lr:0.004289, total loss:0.000045
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:125, MSE: 2.8817217753385194e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:126, lr:0.004200, total loss:0.000048
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:126, MSE: 3.073285552090965e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:127, lr:0.004111, total loss:0.000045
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:127, MSE: 2.4994378691189922e-05
+2025-05-26 17:47 - function:Train - INFO - [Test] MSE: 0.00025537, MAE: 0.013380, MAPE: 0.014233, RMSE: 0.015980
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:128, lr:0.004022, total loss:0.000042
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:128, MSE: 2.6678895665099844e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:129, lr:0.003934, total loss:0.000042
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:129, MSE: 2.7170965040568262e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:130, lr:0.003846, total loss:0.000043
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:130, MSE: 2.6455249098944478e-05
+2025-05-26 17:47 - function:Train - INFO - [Train] epoch:131, lr:0.003759, total loss:0.000042
+2025-05-26 17:47 - function:Train - INFO - [Valid] epoch:131, MSE: 2.4805871362332255e-05
+2025-05-26 17:47 - function:Train - INFO - [Test] MSE: 0.00026956, MAE: 0.013882, MAPE: 0.014784, RMSE: 0.016418
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:132, lr:0.003672, total loss:0.000043
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:132, MSE: 2.85122478089761e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:133, lr:0.003586, total loss:0.000041
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:133, MSE: 2.5083931177505292e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:134, lr:0.003500, total loss:0.000040
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:134, MSE: 2.656549258972518e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:135, lr:0.003415, total loss:0.000040
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:135, MSE: 2.4775696147116832e-05
+2025-05-26 17:48 - function:Train - INFO - [Test] MSE: 0.00026957, MAE: 0.013839, MAPE: 0.014746, RMSE: 0.016419
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:136, lr:0.003330, total loss:0.000038
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:136, MSE: 2.620207487780135e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:137, lr:0.003246, total loss:0.000042
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:137, MSE: 2.564743408584036e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:138, lr:0.003162, total loss:0.000041
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:138, MSE: 2.6462526875548065e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:139, lr:0.003079, total loss:0.000041
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:139, MSE: 2.3667591449338943e-05
+2025-05-26 17:48 - function:Train - INFO - [Test] MSE: 0.00025982, MAE: 0.013493, MAPE: 0.014360, RMSE: 0.016119
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:140, lr:0.002997, total loss:0.000040
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:140, MSE: 2.4221795683843084e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:141, lr:0.002916, total loss:0.000039
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:141, MSE: 2.3704611521679908e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:142, lr:0.002835, total loss:0.000043
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:142, MSE: 2.4830866095726378e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:143, lr:0.002755, total loss:0.000040
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:143, MSE: 2.7674321245285682e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:144, lr:0.002676, total loss:0.000041
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:144, MSE: 2.3844113457016647e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:145, lr:0.002598, total loss:0.000038
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:145, MSE: 2.364243846386671e-05
+2025-05-26 17:48 - function:Train - INFO - [Test] MSE: 0.00025909, MAE: 0.013494, MAPE: 0.014364, RMSE: 0.016096
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:146, lr:0.002520, total loss:0.000039
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:146, MSE: 2.450385181873571e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:147, lr:0.002444, total loss:0.000038
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:147, MSE: 2.387070890108589e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:148, lr:0.002368, total loss:0.000038
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:148, MSE: 2.4603194106020965e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:149, lr:0.002294, total loss:0.000039
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:149, MSE: 2.3253584004123695e-05
+2025-05-26 17:48 - function:Train - INFO - [Test] MSE: 0.00026531, MAE: 0.013625, MAPE: 0.014517, RMSE: 0.016288
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:150, lr:0.002220, total loss:0.000037
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:150, MSE: 2.523387774999719e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:151, lr:0.002147, total loss:0.000037
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:151, MSE: 2.5358973289257847e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:152, lr:0.002075, total loss:0.000039
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:152, MSE: 2.9445101972669363e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:153, lr:0.002005, total loss:0.000039
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:153, MSE: 2.36212472373154e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:154, lr:0.001935, total loss:0.000038
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:154, MSE: 2.3357873942586593e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:155, lr:0.001866, total loss:0.000039
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:155, MSE: 2.344450149394106e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:156, lr:0.001799, total loss:0.000037
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:156, MSE: 2.3488224542234093e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:157, lr:0.001733, total loss:0.000038
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:157, MSE: 2.3055970814311877e-05
+2025-05-26 17:48 - function:Train - INFO - [Test] MSE: 0.00025984, MAE: 0.013495, MAPE: 0.014360, RMSE: 0.016120
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:158, lr:0.001667, total loss:0.000038
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:158, MSE: 2.3758668248774484e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:159, lr:0.001603, total loss:0.000037
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:159, MSE: 2.441721699142363e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:160, lr:0.001540, total loss:0.000037
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:160, MSE: 2.3813132429495454e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:161, lr:0.001479, total loss:0.000036
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:161, MSE: 2.286400558659807e-05
+2025-05-26 17:48 - function:Train - INFO - [Test] MSE: 0.00025392, MAE: 0.013236, MAPE: 0.014082, RMSE: 0.015935
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:162, lr:0.001418, total loss:0.000038
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:162, MSE: 2.3784734366927296e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:163, lr:0.001359, total loss:0.000036
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:163, MSE: 2.2765381800127216e-05
+2025-05-26 17:48 - function:Train - INFO - [Test] MSE: 0.00025403, MAE: 0.013261, MAPE: 0.014108, RMSE: 0.015938
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:164, lr:0.001302, total loss:0.000035
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:164, MSE: 2.3042268367134966e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:165, lr:0.001245, total loss:0.000036
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:165, MSE: 2.313188997504767e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:166, lr:0.001190, total loss:0.000036
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:166, MSE: 2.305271482327953e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:167, lr:0.001136, total loss:0.000036
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:167, MSE: 2.380389196332544e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:168, lr:0.001083, total loss:0.000037
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:168, MSE: 2.3277745640370995e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:169, lr:0.001032, total loss:0.000036
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:169, MSE: 2.330563438590616e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:170, lr:0.000982, total loss:0.000035
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:170, MSE: 2.298316394444555e-05
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:171, lr:0.000934, total loss:0.000035
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:171, MSE: 2.2441705368692055e-05
+2025-05-26 17:48 - function:Train - INFO - [Test] MSE: 0.00025387, MAE: 0.013226, MAPE: 0.014071, RMSE: 0.015933
+2025-05-26 17:48 - function:Train - INFO - [Train] epoch:172, lr:0.000887, total loss:0.000036
+2025-05-26 17:48 - function:Train - INFO - [Valid] epoch:172, MSE: 2.2288395484793e-05
+2025-05-26 17:48 - function:Train - INFO - [Test] MSE: 0.00026158, MAE: 0.013439, MAPE: 0.014306, RMSE: 0.016173
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:173, lr:0.000841, total loss:0.000036
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:173, MSE: 2.2857673684484325e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:174, lr:0.000797, total loss:0.000036
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:174, MSE: 2.290395786985755e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:175, lr:0.000755, total loss:0.000036
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:175, MSE: 2.4062559532467276e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:176, lr:0.000714, total loss:0.000038
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:176, MSE: 2.377465534664225e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:177, lr:0.000674, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:177, MSE: 2.2520427592098713e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:178, lr:0.000636, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:178, MSE: 2.266176488774363e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:179, lr:0.000599, total loss:0.000036
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:179, MSE: 2.2241751139517874e-05
+2025-05-26 17:49 - function:Train - INFO - [Test] MSE: 0.00025325, MAE: 0.013190, MAPE: 0.014031, RMSE: 0.015914
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:180, lr:0.000564, total loss:0.000036
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:180, MSE: 2.42483765759971e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:181, lr:0.000531, total loss:0.000036
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:181, MSE: 2.2154225007398054e-05
+2025-05-26 17:49 - function:Train - INFO - [Test] MSE: 0.00025442, MAE: 0.013212, MAPE: 0.014059, RMSE: 0.015951
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:182, lr:0.000499, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:182, MSE: 2.2780246581532992e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:183, lr:0.000469, total loss:0.000034
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:183, MSE: 2.26878091780236e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:184, lr:0.000440, total loss:0.000034
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:184, MSE: 2.2546746549778618e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:185, lr:0.000413, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:185, MSE: 2.2218984668143094e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:186, lr:0.000387, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:186, MSE: 2.2028028979548253e-05
+2025-05-26 17:49 - function:Train - INFO - [Test] MSE: 0.00025991, MAE: 0.013378, MAPE: 0.014240, RMSE: 0.016122
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:187, lr:0.000363, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:187, MSE: 2.2021120457793586e-05
+2025-05-26 17:49 - function:Train - INFO - [Test] MSE: 0.00025570, MAE: 0.013213, MAPE: 0.014065, RMSE: 0.015991
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:188, lr:0.000341, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:188, MSE: 2.210284219472669e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:189, lr:0.000320, total loss:0.000034
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:189, MSE: 2.1986756109981798e-05
+2025-05-26 17:49 - function:Train - INFO - [Test] MSE: 0.00025759, MAE: 0.013317, MAPE: 0.014171, RMSE: 0.016050
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:190, lr:0.000301, total loss:0.000034
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:190, MSE: 2.2608872313867323e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:191, lr:0.000283, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:191, MSE: 2.1968693545204587e-05
+2025-05-26 17:49 - function:Train - INFO - [Test] MSE: 0.00025950, MAE: 0.013345, MAPE: 0.014208, RMSE: 0.016109
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:192, lr:0.000268, total loss:0.000034
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:192, MSE: 2.2654170606983826e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:193, lr:0.000253, total loss:0.000034
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:193, MSE: 2.2610192900174297e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:194, lr:0.000241, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:194, MSE: 2.2082074792706408e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:195, lr:0.000230, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:195, MSE: 2.2425350834964775e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:196, lr:0.000221, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:196, MSE: 2.2095571694080718e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:197, lr:0.000213, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:197, MSE: 2.219971429440193e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:198, lr:0.000208, total loss:0.000034
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:198, MSE: 2.251586556667462e-05
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:199, lr:0.000203, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:199, MSE: 2.1908770577283576e-05
+2025-05-26 17:49 - function:Train - INFO - [Test] MSE: 0.00025858, MAE: 0.013336, MAPE: 0.014191, RMSE: 0.016080
+2025-05-26 17:49 - function:Train - INFO - [Train] epoch:200, lr:0.000201, total loss:0.000035
+2025-05-26 17:49 - function:Train - INFO - [Valid] epoch:200, MSE: 2.201072493335232e-05
+data path:
+['data/MIT data\\2017-05-12\\2017-05-12_battery-1.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-11.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-12.csv']
+data path:
+['data/MIT data\\2017-05-12\\2017-05-12_battery-10.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-15.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-20.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-25.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-30.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-35.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-40.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-45.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-5.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-15.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-20.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-25.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-30.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-35.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-40.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-45.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-5.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-10.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-15.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-25.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-30.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-40.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-45.csv']
+2025-06-01 10:32 - function:_save_args - INFO - Args:
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	model:PINN
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	dataset:MIT
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	xjtu_batch:2C
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	in_same_batch:True
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	tju_batch:0
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	tju_train_batch:-1
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	tju_test_batch:-1
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	epochs:200
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	early_stop:20
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	warmup_lr:0.002
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	lr:0.01
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	final_lr:0.0002
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	lr_F:0.001
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	u_layers_num:3
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	u_hidden_dim:60
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	F_layers_num:3
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	lstm_hidden_dim:60
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	bilstm_hidden_dim:60
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	alpha:1
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	beta:0.02
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	save_folder:results_small2/MIT results (small sample 3)/PINN/battery3/Experiment7
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	log_dir:logging.txt
+2025-06-01 10:32 - function:_save_args - CRITICAL - 	batch_size:128
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:1, lr:0.002000, total loss:0.211867
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:1, MSE: 0.022105589509010315
+2025-06-01 10:32 - function:Train - INFO - [Test] MSE: 0.03286592, MAE: 0.139456, MAPE: 0.208656, RMSE: 0.181290
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:2, lr:0.002276, total loss:0.018359
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:2, MSE: 0.0009690746082924306
+2025-06-01 10:32 - function:Train - INFO - [Test] MSE: 0.00648126, MAE: 0.045873, MAPE: 0.059656, RMSE: 0.080506
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:3, lr:0.002552, total loss:0.009310
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:3, MSE: 0.000706715218257159
+2025-06-01 10:32 - function:Train - INFO - [Test] MSE: 0.00386406, MAE: 0.037242, MAPE: 0.044199, RMSE: 0.062162
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:4, lr:0.002828, total loss:0.007357
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:4, MSE: 0.0005269385292194784
+2025-06-01 10:32 - function:Train - INFO - [Test] MSE: 0.00315438, MAE: 0.030006, MAPE: 0.037140, RMSE: 0.056164
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:5, lr:0.003103, total loss:0.006117
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:5, MSE: 0.0003203039523214102
+2025-06-01 10:32 - function:Train - INFO - [Test] MSE: 0.00244313, MAE: 0.025211, MAPE: 0.030761, RMSE: 0.049428
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:6, lr:0.003379, total loss:0.005344
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:6, MSE: 0.00021673370792996138
+2025-06-01 10:32 - function:Train - INFO - [Test] MSE: 0.00179364, MAE: 0.022066, MAPE: 0.026058, RMSE: 0.042351
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:7, lr:0.003655, total loss:0.004982
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:7, MSE: 0.000314468692522496
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:8, lr:0.003931, total loss:0.004202
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:8, MSE: 0.0001804289931897074
+2025-06-01 10:32 - function:Train - INFO - [Test] MSE: 0.00102838, MAE: 0.018013, MAPE: 0.020472, RMSE: 0.032068
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:9, lr:0.004207, total loss:0.003773
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:9, MSE: 0.00017944173305295408
+2025-06-01 10:32 - function:Train - INFO - [Test] MSE: 0.00087404, MAE: 0.018062, MAPE: 0.020234, RMSE: 0.029564
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:10, lr:0.004483, total loss:0.003361
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:10, MSE: 0.0001952597958734259
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:11, lr:0.004759, total loss:0.003067
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:11, MSE: 0.0001480658247601241
+2025-06-01 10:32 - function:Train - INFO - [Test] MSE: 0.00051302, MAE: 0.012998, MAPE: 0.014280, RMSE: 0.022650
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:12, lr:0.005034, total loss:0.002644
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:12, MSE: 0.00012933429388795048
+2025-06-01 10:32 - function:Train - INFO - [Test] MSE: 0.00044323, MAE: 0.014825, MAPE: 0.016056, RMSE: 0.021053
+2025-06-01 10:32 - function:Train - INFO - [Train] epoch:13, lr:0.005310, total loss:0.002073
+2025-06-01 10:32 - function:Train - INFO - [Valid] epoch:13, MSE: 0.00013208220480009913
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:14, lr:0.005586, total loss:0.001618
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:14, MSE: 0.00018135116260964423
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:15, lr:0.005862, total loss:0.001186
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:15, MSE: 0.00014335013111121953
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:16, lr:0.006138, total loss:0.000864
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:16, MSE: 0.00011866995191667229
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00031378, MAE: 0.014666, MAPE: 0.015581, RMSE: 0.017714
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:17, lr:0.006414, total loss:0.000602
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:17, MSE: 0.0001319202856393531
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:18, lr:0.006690, total loss:0.000447
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:18, MSE: 0.0001337734574917704
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:19, lr:0.006966, total loss:0.000358
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:19, MSE: 0.00010156524513149634
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00026308, MAE: 0.012845, MAPE: 0.013609, RMSE: 0.016220
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:20, lr:0.007241, total loss:0.000249
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:20, MSE: 8.948388858698308e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00025101, MAE: 0.012767, MAPE: 0.013530, RMSE: 0.015843
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:21, lr:0.007517, total loss:0.000203
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:21, MSE: 9.419518755748868e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:22, lr:0.007793, total loss:0.000177
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:22, MSE: 8.159413846442476e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00028094, MAE: 0.014284, MAPE: 0.015155, RMSE: 0.016761
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:23, lr:0.008069, total loss:0.000164
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:23, MSE: 7.893377915024757e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00032178, MAE: 0.015613, MAPE: 0.016616, RMSE: 0.017938
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:24, lr:0.008345, total loss:0.000153
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:24, MSE: 6.838791887275875e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00029108, MAE: 0.014547, MAPE: 0.015477, RMSE: 0.017061
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:25, lr:0.008621, total loss:0.000142
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:25, MSE: 7.232454663608223e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:26, lr:0.008897, total loss:0.000137
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:26, MSE: 6.671345181530342e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00034754, MAE: 0.016224, MAPE: 0.017320, RMSE: 0.018642
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:27, lr:0.009172, total loss:0.000129
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:27, MSE: 5.5546508519910276e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00029543, MAE: 0.014347, MAPE: 0.015328, RMSE: 0.017188
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:28, lr:0.009448, total loss:0.000122
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:28, MSE: 6.204024248290807e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:29, lr:0.009724, total loss:0.000119
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:29, MSE: 5.544432860915549e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00032089, MAE: 0.015337, MAPE: 0.016386, RMSE: 0.017914
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:30, lr:0.010000, total loss:0.000115
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:30, MSE: 5.218876322032884e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00034179, MAE: 0.015808, MAPE: 0.016921, RMSE: 0.018488
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:31, lr:0.010000, total loss:0.000113
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:31, MSE: 6.232923624338582e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:32, lr:0.009999, total loss:0.000112
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:32, MSE: 5.355478060664609e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:33, lr:0.009997, total loss:0.000105
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:33, MSE: 4.471398642635904e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00032331, MAE: 0.014375, MAPE: 0.015467, RMSE: 0.017981
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:34, lr:0.009992, total loss:0.000101
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:34, MSE: 4.480307688936591e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:35, lr:0.009987, total loss:0.000096
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:35, MSE: 4.947285196976736e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:36, lr:0.009979, total loss:0.000093
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:36, MSE: 4.94631749461405e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:37, lr:0.009970, total loss:0.000089
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:37, MSE: 4.066114706802182e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00031672, MAE: 0.014288, MAPE: 0.015366, RMSE: 0.017797
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:38, lr:0.009959, total loss:0.000086
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:38, MSE: 4.68618018203415e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:39, lr:0.009947, total loss:0.000085
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:39, MSE: 4.1607720049796626e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:40, lr:0.009932, total loss:0.000083
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:40, MSE: 3.982023918069899e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00032680, MAE: 0.014536, MAPE: 0.015632, RMSE: 0.018078
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:41, lr:0.009917, total loss:0.000078
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:41, MSE: 3.958535671699792e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00034944, MAE: 0.014800, MAPE: 0.015972, RMSE: 0.018693
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:42, lr:0.009899, total loss:0.000078
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:42, MSE: 4.167446604697034e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:43, lr:0.009880, total loss:0.000079
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:43, MSE: 3.994837970822118e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:44, lr:0.009859, total loss:0.000075
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:44, MSE: 4.1160586988553405e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:45, lr:0.009837, total loss:0.000075
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:45, MSE: 3.761530388146639e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00036925, MAE: 0.015516, MAPE: 0.016727, RMSE: 0.019216
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:46, lr:0.009813, total loss:0.000071
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:46, MSE: 3.8507001590915024e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:47, lr:0.009787, total loss:0.000071
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:47, MSE: 3.593641667976044e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00036373, MAE: 0.014899, MAPE: 0.016098, RMSE: 0.019072
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:48, lr:0.009760, total loss:0.000073
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:48, MSE: 3.5204808227717876e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00039420, MAE: 0.016011, MAPE: 0.017291, RMSE: 0.019854
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:49, lr:0.009731, total loss:0.000073
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:49, MSE: 3.511158865876496e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00038074, MAE: 0.015751, MAPE: 0.016991, RMSE: 0.019512
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:50, lr:0.009701, total loss:0.000070
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:50, MSE: 3.482776810415089e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00039537, MAE: 0.016077, MAPE: 0.017364, RMSE: 0.019884
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:51, lr:0.009669, total loss:0.000067
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:51, MSE: 3.707719952217303e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:52, lr:0.009636, total loss:0.000070
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:52, MSE: 3.533068593242206e-05
+2025-06-01 10:33 - function:Train - INFO - [Train] epoch:53, lr:0.009601, total loss:0.000072
+2025-06-01 10:33 - function:Train - INFO - [Valid] epoch:53, MSE: 3.350259066792205e-05
+2025-06-01 10:33 - function:Train - INFO - [Test] MSE: 0.00040146, MAE: 0.016051, MAPE: 0.017342, RMSE: 0.020036
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:54, lr:0.009564, total loss:0.000066
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:54, MSE: 3.822436337941326e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:55, lr:0.009526, total loss:0.000067
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:55, MSE: 4.3518382881302387e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:56, lr:0.009486, total loss:0.000066
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:56, MSE: 3.628131526056677e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:57, lr:0.009445, total loss:0.000062
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:57, MSE: 3.2603060390101746e-05
+2025-06-01 10:34 - function:Train - INFO - [Test] MSE: 0.00042919, MAE: 0.016611, MAPE: 0.017977, RMSE: 0.020717
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:58, lr:0.009403, total loss:0.000063
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:58, MSE: 4.3499581806827337e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:59, lr:0.009359, total loss:0.000069
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:59, MSE: 3.625005774665624e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:60, lr:0.009313, total loss:0.000064
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:60, MSE: 3.7560144846793264e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:61, lr:0.009266, total loss:0.000063
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:61, MSE: 4.169655221630819e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:62, lr:0.009218, total loss:0.000061
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:62, MSE: 3.355298758833669e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:63, lr:0.009168, total loss:0.000062
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:63, MSE: 3.53655414073728e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:64, lr:0.009117, total loss:0.000061
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:64, MSE: 3.168966941302642e-05
+2025-06-01 10:34 - function:Train - INFO - [Test] MSE: 0.00040859, MAE: 0.016122, MAPE: 0.017428, RMSE: 0.020214
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:65, lr:0.009064, total loss:0.000062
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:65, MSE: 3.400256537133828e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:66, lr:0.009010, total loss:0.000063
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:66, MSE: 3.336324152769521e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:67, lr:0.008955, total loss:0.000065
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:67, MSE: 3.5535496863303706e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:68, lr:0.008898, total loss:0.000060
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:68, MSE: 3.1560910429107025e-05
+2025-06-01 10:34 - function:Train - INFO - [Test] MSE: 0.00038756, MAE: 0.015693, MAPE: 0.016945, RMSE: 0.019687
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:69, lr:0.008841, total loss:0.000058
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:69, MSE: 3.081276736338623e-05
+2025-06-01 10:34 - function:Train - INFO - [Test] MSE: 0.00041039, MAE: 0.016289, MAPE: 0.017594, RMSE: 0.020258
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:70, lr:0.008782, total loss:0.000060
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:70, MSE: 3.431558434385806e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:71, lr:0.008721, total loss:0.000059
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:71, MSE: 3.329054015921429e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:72, lr:0.008660, total loss:0.000055
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:72, MSE: 3.265090344939381e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:73, lr:0.008597, total loss:0.000057
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:73, MSE: 3.461592132225633e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:74, lr:0.008533, total loss:0.000057
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:74, MSE: 3.145140362903476e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:75, lr:0.008467, total loss:0.000055
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:75, MSE: 3.230287256883457e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:76, lr:0.008401, total loss:0.000055
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:76, MSE: 3.133789505227469e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:77, lr:0.008334, total loss:0.000055
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:77, MSE: 3.1808365747565404e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:78, lr:0.008265, total loss:0.000057
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:78, MSE: 3.133762947982177e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:79, lr:0.008195, total loss:0.000056
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:79, MSE: 3.422062945901416e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:80, lr:0.008125, total loss:0.000058
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:80, MSE: 3.4418670111335814e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:81, lr:0.008053, total loss:0.000053
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:81, MSE: 3.0532093660440296e-05
+2025-06-01 10:34 - function:Train - INFO - [Test] MSE: 0.00037238, MAE: 0.015934, MAPE: 0.017132, RMSE: 0.019297
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:82, lr:0.007980, total loss:0.000055
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:82, MSE: 3.099108289461583e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:83, lr:0.007906, total loss:0.000057
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:83, MSE: 3.134677899652161e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:84, lr:0.007832, total loss:0.000057
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:84, MSE: 3.51743983628694e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:85, lr:0.007756, total loss:0.000055
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:85, MSE: 3.233937968616374e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:86, lr:0.007680, total loss:0.000056
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:86, MSE: 3.093726991210133e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:87, lr:0.007602, total loss:0.000054
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:87, MSE: 3.01190357276937e-05
+2025-06-01 10:34 - function:Train - INFO - [Test] MSE: 0.00041639, MAE: 0.016893, MAPE: 0.018207, RMSE: 0.020406
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:88, lr:0.007524, total loss:0.000057
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:88, MSE: 3.0024275474715978e-05
+2025-06-01 10:34 - function:Train - INFO - [Test] MSE: 0.00040055, MAE: 0.016587, MAPE: 0.017865, RMSE: 0.020014
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:89, lr:0.007445, total loss:0.000056
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:89, MSE: 3.953583654947579e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:90, lr:0.007365, total loss:0.000056
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:90, MSE: 3.854717579088174e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:91, lr:0.007284, total loss:0.000055
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:91, MSE: 3.0141341994749382e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:92, lr:0.007203, total loss:0.000056
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:92, MSE: 2.9688932045246474e-05
+2025-06-01 10:34 - function:Train - INFO - [Test] MSE: 0.00037801, MAE: 0.016187, MAPE: 0.017382, RMSE: 0.019442
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:93, lr:0.007121, total loss:0.000053
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:93, MSE: 3.057130015804432e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:94, lr:0.007038, total loss:0.000051
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:94, MSE: 3.004633981618099e-05
+2025-06-01 10:34 - function:Train - INFO - [Train] epoch:95, lr:0.006954, total loss:0.000052
+2025-06-01 10:34 - function:Train - INFO - [Valid] epoch:95, MSE: 3.31987212121021e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:96, lr:0.006870, total loss:0.000054
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:96, MSE: 2.8929091058671474e-05
+2025-06-01 10:35 - function:Train - INFO - [Test] MSE: 0.00037964, MAE: 0.016521, MAPE: 0.017711, RMSE: 0.019484
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:97, lr:0.006785, total loss:0.000051
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:97, MSE: 3.046992605959531e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:98, lr:0.006700, total loss:0.000053
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:98, MSE: 2.96554990200093e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:99, lr:0.006614, total loss:0.000052
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:99, MSE: 2.9311802791198716e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:100, lr:0.006528, total loss:0.000053
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:100, MSE: 3.0396118745557033e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:101, lr:0.006441, total loss:0.000050
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:101, MSE: 3.1028375815367326e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:102, lr:0.006354, total loss:0.000050
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:102, MSE: 3.2046009437181056e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:103, lr:0.006266, total loss:0.000052
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:103, MSE: 3.4295891964575276e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:104, lr:0.006178, total loss:0.000054
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:104, MSE: 3.2190349884331226e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:105, lr:0.006089, total loss:0.000053
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:105, MSE: 3.617571564973332e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:106, lr:0.006000, total loss:0.000052
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:106, MSE: 2.9937917133793235e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:107, lr:0.005911, total loss:0.000048
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:107, MSE: 2.9311298931133933e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:108, lr:0.005822, total loss:0.000049
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:108, MSE: 2.8178792490507476e-05
+2025-06-01 10:35 - function:Train - INFO - [Test] MSE: 0.00039721, MAE: 0.016898, MAPE: 0.018136, RMSE: 0.019930
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:109, lr:0.005732, total loss:0.000047
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:109, MSE: 2.9495839044102468e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:110, lr:0.005642, total loss:0.000050
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:110, MSE: 2.8214311896590516e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:111, lr:0.005552, total loss:0.000050
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:111, MSE: 3.063836265937425e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:112, lr:0.005462, total loss:0.000052
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:112, MSE: 3.88687512895558e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:113, lr:0.005372, total loss:0.000051
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:113, MSE: 3.085476055275649e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:114, lr:0.005281, total loss:0.000048
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:114, MSE: 2.7405121727497317e-05
+2025-06-01 10:35 - function:Train - INFO - [Test] MSE: 0.00037425, MAE: 0.016294, MAPE: 0.017480, RMSE: 0.019346
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:115, lr:0.005191, total loss:0.000049
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:115, MSE: 2.895694888138678e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:116, lr:0.005100, total loss:0.000048
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:116, MSE: 3.1406285415869206e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:117, lr:0.005009, total loss:0.000050
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:117, MSE: 3.197264959453605e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:118, lr:0.004919, total loss:0.000048
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:118, MSE: 2.85161477222573e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:119, lr:0.004828, total loss:0.000049
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:119, MSE: 2.9362023269641213e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:120, lr:0.004738, total loss:0.000048
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:120, MSE: 2.9315557185327634e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:121, lr:0.004648, total loss:0.000046
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:121, MSE: 3.280263263150118e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:122, lr:0.004558, total loss:0.000049
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:122, MSE: 2.818083157762885e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:123, lr:0.004468, total loss:0.000048
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:123, MSE: 3.057864887523465e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:124, lr:0.004378, total loss:0.000048
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:124, MSE: 3.1203442631522194e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:125, lr:0.004289, total loss:0.000045
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:125, MSE: 2.873947232728824e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:126, lr:0.004200, total loss:0.000046
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:126, MSE: 2.911666342697572e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:127, lr:0.004111, total loss:0.000047
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:127, MSE: 2.8764488888555206e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:128, lr:0.004022, total loss:0.000046
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:128, MSE: 3.242144885007292e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:129, lr:0.003934, total loss:0.000046
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:129, MSE: 2.9490460292436182e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:130, lr:0.003846, total loss:0.000046
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:130, MSE: 2.8172247766633518e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:131, lr:0.003759, total loss:0.000045
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:131, MSE: 2.6602974685374647e-05
+2025-06-01 10:35 - function:Train - INFO - [Test] MSE: 0.00037137, MAE: 0.016386, MAPE: 0.017558, RMSE: 0.019271
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:132, lr:0.003672, total loss:0.000046
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:132, MSE: 2.8320342607912607e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:133, lr:0.003586, total loss:0.000046
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:133, MSE: 3.0908366170478985e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:134, lr:0.003500, total loss:0.000049
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:134, MSE: 2.82068649539724e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:135, lr:0.003415, total loss:0.000047
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:135, MSE: 2.6600848286761902e-05
+2025-06-01 10:35 - function:Train - INFO - [Test] MSE: 0.00035469, MAE: 0.016077, MAPE: 0.017197, RMSE: 0.018833
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:136, lr:0.003330, total loss:0.000044
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:136, MSE: 2.6878435164690018e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:137, lr:0.003246, total loss:0.000044
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:137, MSE: 2.7776464776252396e-05
+2025-06-01 10:35 - function:Train - INFO - [Train] epoch:138, lr:0.003162, total loss:0.000044
+2025-06-01 10:35 - function:Train - INFO - [Valid] epoch:138, MSE: 2.6798590624821372e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:139, lr:0.003079, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:139, MSE: 2.7080772269982845e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:140, lr:0.002997, total loss:0.000045
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:140, MSE: 2.9626255127368495e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:141, lr:0.002916, total loss:0.000046
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:141, MSE: 2.6674211767385714e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:142, lr:0.002835, total loss:0.000046
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:142, MSE: 2.6837404220714234e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:143, lr:0.002755, total loss:0.000047
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:143, MSE: 2.6878258722717874e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:144, lr:0.002676, total loss:0.000047
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:144, MSE: 2.919221151387319e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:145, lr:0.002598, total loss:0.000047
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:145, MSE: 2.7786983991973102e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:146, lr:0.002520, total loss:0.000046
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:146, MSE: 2.81114498648094e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:147, lr:0.002444, total loss:0.000045
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:147, MSE: 2.7182035410078242e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:148, lr:0.002368, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:148, MSE: 2.644979758770205e-05
+2025-06-01 10:36 - function:Train - INFO - [Test] MSE: 0.00037263, MAE: 0.016569, MAPE: 0.017728, RMSE: 0.019304
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:149, lr:0.002294, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:149, MSE: 2.684141873032786e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:150, lr:0.002220, total loss:0.000045
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:150, MSE: 2.9821885618730448e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:151, lr:0.002147, total loss:0.000045
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:151, MSE: 2.6528676244197413e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:152, lr:0.002075, total loss:0.000046
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:152, MSE: 2.6138224711758085e-05
+2025-06-01 10:36 - function:Train - INFO - [Test] MSE: 0.00036197, MAE: 0.016230, MAPE: 0.017375, RMSE: 0.019026
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:153, lr:0.002005, total loss:0.000045
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:153, MSE: 2.6040443117381074e-05
+2025-06-01 10:36 - function:Train - INFO - [Test] MSE: 0.00036364, MAE: 0.016217, MAPE: 0.017366, RMSE: 0.019069
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:154, lr:0.001935, total loss:0.000043
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:154, MSE: 2.8345897590043023e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:155, lr:0.001866, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:155, MSE: 2.615428456920199e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:156, lr:0.001799, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:156, MSE: 2.5747905965545215e-05
+2025-06-01 10:36 - function:Train - INFO - [Test] MSE: 0.00036175, MAE: 0.016212, MAPE: 0.017354, RMSE: 0.019020
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:157, lr:0.001733, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:157, MSE: 2.880656029446982e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:158, lr:0.001667, total loss:0.000045
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:158, MSE: 2.6003328457591124e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:159, lr:0.001603, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:159, MSE: 2.6171235731453635e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:160, lr:0.001540, total loss:0.000043
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:160, MSE: 2.6221790903946385e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:161, lr:0.001479, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:161, MSE: 2.6869702196563594e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:162, lr:0.001418, total loss:0.000045
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:162, MSE: 2.6048675863421522e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:163, lr:0.001359, total loss:0.000043
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:163, MSE: 2.5991546863224357e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:164, lr:0.001302, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:164, MSE: 2.5563012968632393e-05
+2025-06-01 10:36 - function:Train - INFO - [Test] MSE: 0.00035931, MAE: 0.016256, MAPE: 0.017383, RMSE: 0.018956
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:165, lr:0.001245, total loss:0.000043
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:165, MSE: 2.6147192329517566e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:166, lr:0.001190, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:166, MSE: 2.601657251943834e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:167, lr:0.001136, total loss:0.000043
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:167, MSE: 2.565324211900588e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:168, lr:0.001083, total loss:0.000043
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:168, MSE: 2.6813400836545043e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:169, lr:0.001032, total loss:0.000043
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:169, MSE: 2.636727731442079e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:170, lr:0.000982, total loss:0.000042
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:170, MSE: 2.605113149911631e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:171, lr:0.000934, total loss:0.000042
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:171, MSE: 2.5784538593143225e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:172, lr:0.000887, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:172, MSE: 2.8722248316626064e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:173, lr:0.000841, total loss:0.000044
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:173, MSE: 2.6475254344404675e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:174, lr:0.000797, total loss:0.000043
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:174, MSE: 2.5628965886426158e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:175, lr:0.000755, total loss:0.000042
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:175, MSE: 2.5997956981882453e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:176, lr:0.000714, total loss:0.000041
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:176, MSE: 2.631702591315843e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:177, lr:0.000674, total loss:0.000043
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:177, MSE: 2.7369207600713708e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:178, lr:0.000636, total loss:0.000041
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:178, MSE: 2.5507426471449435e-05
+2025-06-01 10:36 - function:Train - INFO - [Test] MSE: 0.00035776, MAE: 0.016177, MAPE: 0.017305, RMSE: 0.018914
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:179, lr:0.000599, total loss:0.000042
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:179, MSE: 2.5446992367506027e-05
+2025-06-01 10:36 - function:Train - INFO - [Test] MSE: 0.00035443, MAE: 0.016092, MAPE: 0.017212, RMSE: 0.018826
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:180, lr:0.000564, total loss:0.000043
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:180, MSE: 2.5872050173347816e-05
+2025-06-01 10:36 - function:Train - INFO - [Train] epoch:181, lr:0.000531, total loss:0.000041
+2025-06-01 10:36 - function:Train - INFO - [Valid] epoch:181, MSE: 2.613103060866706e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:182, lr:0.000499, total loss:0.000041
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:182, MSE: 2.6297242584405467e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:183, lr:0.000469, total loss:0.000040
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:183, MSE: 2.5690682377899066e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:184, lr:0.000440, total loss:0.000042
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:184, MSE: 2.5683510102680884e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:185, lr:0.000413, total loss:0.000041
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:185, MSE: 2.5665551220299676e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:186, lr:0.000387, total loss:0.000041
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:186, MSE: 2.532810867705848e-05
+2025-06-01 10:37 - function:Train - INFO - [Test] MSE: 0.00036426, MAE: 0.016345, MAPE: 0.017488, RMSE: 0.019086
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:187, lr:0.000363, total loss:0.000040
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:187, MSE: 2.5511062631267123e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:188, lr:0.000341, total loss:0.000041
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:188, MSE: 2.5547789846314117e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:189, lr:0.000320, total loss:0.000041
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:189, MSE: 2.536280771892052e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:190, lr:0.000301, total loss:0.000041
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:190, MSE: 2.531278551032301e-05
+2025-06-01 10:37 - function:Train - INFO - [Test] MSE: 0.00035754, MAE: 0.016193, MAPE: 0.017319, RMSE: 0.018909
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:191, lr:0.000283, total loss:0.000040
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:191, MSE: 2.5254035790567286e-05
+2025-06-01 10:37 - function:Train - INFO - [Test] MSE: 0.00036418, MAE: 0.016349, MAPE: 0.017493, RMSE: 0.019083
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:192, lr:0.000268, total loss:0.000042
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:192, MSE: 2.5442235710215755e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:193, lr:0.000253, total loss:0.000040
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:193, MSE: 2.5488296159892343e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:194, lr:0.000241, total loss:0.000040
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:194, MSE: 2.5577834094292484e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:195, lr:0.000230, total loss:0.000042
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:195, MSE: 2.542559195717331e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:196, lr:0.000221, total loss:0.000042
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:196, MSE: 2.5206250938936137e-05
+2025-06-01 10:37 - function:Train - INFO - [Test] MSE: 0.00035666, MAE: 0.016176, MAPE: 0.017300, RMSE: 0.018885
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:197, lr:0.000213, total loss:0.000041
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:197, MSE: 2.5176010240102187e-05
+2025-06-01 10:37 - function:Train - INFO - [Test] MSE: 0.00035931, MAE: 0.016242, MAPE: 0.017373, RMSE: 0.018955
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:198, lr:0.000208, total loss:0.000040
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:198, MSE: 2.6140924092032947e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:199, lr:0.000203, total loss:0.000041
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:199, MSE: 2.578044768597465e-05
+2025-06-01 10:37 - function:Train - INFO - [Train] epoch:200, lr:0.000201, total loss:0.000040
+2025-06-01 10:37 - function:Train - INFO - [Valid] epoch:200, MSE: 2.513942490622867e-05
+2025-06-01 10:37 - function:Train - INFO - [Test] MSE: 0.00036018, MAE: 0.016233, MAPE: 0.017368, RMSE: 0.018978
+data path:
+['data/MIT data\\2017-05-12\\2017-05-12_battery-1.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-11.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-12.csv']
+data path:
+['data/MIT data\\2017-05-12\\2017-05-12_battery-10.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-15.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-20.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-25.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-30.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-35.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-40.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-45.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-5.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-15.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-20.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-25.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-30.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-35.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-40.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-45.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-5.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-10.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-15.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-25.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-30.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-40.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-45.csv']
+2025-06-01 23:20 - function:_save_args - INFO - Args:
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	model:PINN
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	dataset:MIT
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	normalization_method:min-max
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	xjtu_batch:2C
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	in_same_batch:True
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	tju_batch:0
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	tju_train_batch:-1
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	tju_test_batch:-1
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	epochs:200
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	early_stop:20
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	warmup_epochs:30
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	warmup_lr:0.002
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	lr:0.01
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	final_lr:0.0002
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	lr_F:0.001
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	u_layers_num:3
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	u_hidden_dim:60
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	F_layers_num:3
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	F_hidden_dim:60
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	lstm_hidden_dim:60
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	bilstm_hidden_dim:60
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	alpha:1
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	beta:0.02
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	save_folder:results_small2/MIT results (small sample 3)/PINN/battery3/Experiment7
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	log_dir:logging.txt
+2025-06-01 23:20 - function:_save_args - CRITICAL - 	batch_size:128
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:1, lr:0.002000, total loss:0.168799
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:1, MSE: 0.0032414100132882595
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.01450282, MAE: 0.086480, MAPE: 0.111303, RMSE: 0.120428
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:2, lr:0.002276, total loss:0.016057
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:2, MSE: 0.0011173427337780595
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.00337974, MAE: 0.036830, MAPE: 0.041471, RMSE: 0.058136
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:3, lr:0.002552, total loss:0.009328
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:3, MSE: 0.0007003575447015464
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.00226649, MAE: 0.028873, MAPE: 0.032557, RMSE: 0.047608
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:4, lr:0.002828, total loss:0.007293
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:4, MSE: 0.0006064597400836647
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.00241839, MAE: 0.032075, MAPE: 0.037629, RMSE: 0.049177
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:5, lr:0.003103, total loss:0.005555
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:5, MSE: 0.00047200635890476406
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.00158709, MAE: 0.029200, MAPE: 0.032835, RMSE: 0.039838
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:6, lr:0.003379, total loss:0.004828
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:6, MSE: 0.00024650394334457815
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.00099421, MAE: 0.021542, MAPE: 0.023987, RMSE: 0.031531
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:7, lr:0.003655, total loss:0.003816
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:7, MSE: 0.00018094258848577738
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.00067621, MAE: 0.017778, MAPE: 0.019493, RMSE: 0.026004
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:8, lr:0.003931, total loss:0.003378
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:8, MSE: 0.0001419533946318552
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.00048486, MAE: 0.014420, MAPE: 0.015769, RMSE: 0.022019
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:9, lr:0.004207, total loss:0.002950
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:9, MSE: 0.00017076886433642358
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:10, lr:0.004483, total loss:0.002515
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:10, MSE: 0.00011744859511964023
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.00041106, MAE: 0.014839, MAPE: 0.016030, RMSE: 0.020275
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:11, lr:0.004759, total loss:0.002255
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:11, MSE: 0.00015191658167168498
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:12, lr:0.005034, total loss:0.001766
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:12, MSE: 0.00010040133929578587
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.00032559, MAE: 0.014097, MAPE: 0.015075, RMSE: 0.018044
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:13, lr:0.005310, total loss:0.001450
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:13, MSE: 0.0001417293242411688
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:14, lr:0.005586, total loss:0.001102
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:14, MSE: 0.00012457971752155572
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:15, lr:0.005862, total loss:0.000833
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:15, MSE: 0.00010806331556523219
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:16, lr:0.006138, total loss:0.000589
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:16, MSE: 7.673417712794617e-05
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.00027873, MAE: 0.013911, MAPE: 0.014767, RMSE: 0.016695
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:17, lr:0.006414, total loss:0.000449
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:17, MSE: 7.750179793220013e-05
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:18, lr:0.006690, total loss:0.000321
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:18, MSE: 6.65400002617389e-05
+2025-06-01 23:20 - function:Train - INFO - [Test] MSE: 0.00025581, MAE: 0.013285, MAPE: 0.014068, RMSE: 0.015994
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:19, lr:0.006966, total loss:0.000253
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:19, MSE: 6.718007352901623e-05
+2025-06-01 23:20 - function:Train - INFO - [Train] epoch:20, lr:0.007241, total loss:0.000219
+2025-06-01 23:20 - function:Train - INFO - [Valid] epoch:20, MSE: 8.084082219284028e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:21, lr:0.007517, total loss:0.000199
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:21, MSE: 7.222609565360472e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:22, lr:0.007793, total loss:0.000176
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:22, MSE: 5.649243394145742e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00025233, MAE: 0.013465, MAPE: 0.014289, RMSE: 0.015885
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:23, lr:0.008069, total loss:0.000163
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:23, MSE: 5.3685456805396825e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00028821, MAE: 0.014623, MAPE: 0.015557, RMSE: 0.016977
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:24, lr:0.008345, total loss:0.000146
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:24, MSE: 4.9550402763998136e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00029151, MAE: 0.014252, MAPE: 0.015210, RMSE: 0.017074
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:25, lr:0.008621, total loss:0.000139
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:25, MSE: 5.707468153559603e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:26, lr:0.008897, total loss:0.000140
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:26, MSE: 4.7011464630486444e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00028816, MAE: 0.013896, MAPE: 0.014861, RMSE: 0.016975
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:27, lr:0.009172, total loss:0.000131
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:27, MSE: 4.757995702675544e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:28, lr:0.009448, total loss:0.000124
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:28, MSE: 5.335617242963053e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:29, lr:0.009724, total loss:0.000121
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:29, MSE: 5.3565821872325614e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:30, lr:0.010000, total loss:0.000124
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:30, MSE: 4.193296263110824e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00033126, MAE: 0.014510, MAPE: 0.015593, RMSE: 0.018201
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:31, lr:0.010000, total loss:0.000112
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:31, MSE: 4.9850194045575336e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:32, lr:0.009999, total loss:0.000114
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:32, MSE: 4.230148988426663e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:33, lr:0.009997, total loss:0.000108
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:33, MSE: 4.877971514360979e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:34, lr:0.009992, total loss:0.000104
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:34, MSE: 4.1471248550806195e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00031267, MAE: 0.013696, MAPE: 0.014735, RMSE: 0.017683
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:35, lr:0.009987, total loss:0.000104
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:35, MSE: 4.4301235902821645e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:36, lr:0.009979, total loss:0.000096
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:36, MSE: 5.049198807682842e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:37, lr:0.009970, total loss:0.000094
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:37, MSE: 4.09588246839121e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00035893, MAE: 0.013852, MAPE: 0.015024, RMSE: 0.018945
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:38, lr:0.009959, total loss:0.000092
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:38, MSE: 4.2758063500514254e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:39, lr:0.009947, total loss:0.000090
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:39, MSE: 4.076079494552687e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00038111, MAE: 0.015500, MAPE: 0.016728, RMSE: 0.019522
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:40, lr:0.009932, total loss:0.000089
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:40, MSE: 4.080093640368432e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:41, lr:0.009917, total loss:0.000092
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:41, MSE: 3.813218791037798e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00033988, MAE: 0.013993, MAPE: 0.015097, RMSE: 0.018436
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:42, lr:0.009899, total loss:0.000083
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:42, MSE: 4.3339307012502104e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:43, lr:0.009880, total loss:0.000083
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:43, MSE: 4.438438554643653e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:44, lr:0.009859, total loss:0.000080
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:44, MSE: 4.65136363345664e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:45, lr:0.009837, total loss:0.000085
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:45, MSE: 4.3901083699893206e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:46, lr:0.009813, total loss:0.000081
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:46, MSE: 3.7307563616195694e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00036137, MAE: 0.014042, MAPE: 0.015215, RMSE: 0.019010
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:47, lr:0.009787, total loss:0.000080
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:47, MSE: 4.0668783185537905e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:48, lr:0.009760, total loss:0.000087
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:48, MSE: 5.776671605417505e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:49, lr:0.009731, total loss:0.000086
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:49, MSE: 3.707460928126238e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00039380, MAE: 0.015312, MAPE: 0.016570, RMSE: 0.019844
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:50, lr:0.009701, total loss:0.000078
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:50, MSE: 4.4068641727790236e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:51, lr:0.009669, total loss:0.000077
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:51, MSE: 4.5020715333521366e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:52, lr:0.009636, total loss:0.000079
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:52, MSE: 4.932468436891213e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:53, lr:0.009601, total loss:0.000076
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:53, MSE: 3.772343188757077e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:54, lr:0.009564, total loss:0.000073
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:54, MSE: 3.7125882954569533e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:55, lr:0.009526, total loss:0.000070
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:55, MSE: 3.634592212620191e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00039270, MAE: 0.015725, MAPE: 0.016981, RMSE: 0.019817
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:56, lr:0.009486, total loss:0.000074
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:56, MSE: 6.162307545309886e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:57, lr:0.009445, total loss:0.000077
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:57, MSE: 4.239574263920076e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:58, lr:0.009403, total loss:0.000070
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:58, MSE: 3.553517672116868e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00038356, MAE: 0.015423, MAPE: 0.016651, RMSE: 0.019585
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:59, lr:0.009359, total loss:0.000067
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:59, MSE: 4.082552914042026e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:60, lr:0.009313, total loss:0.000068
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:60, MSE: 3.5939814551966265e-05
+2025-06-01 23:21 - function:Train - INFO - [Train] epoch:61, lr:0.009266, total loss:0.000064
+2025-06-01 23:21 - function:Train - INFO - [Valid] epoch:61, MSE: 3.4290012990823016e-05
+2025-06-01 23:21 - function:Train - INFO - [Test] MSE: 0.00035723, MAE: 0.014885, MAPE: 0.016037, RMSE: 0.018901
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:62, lr:0.009218, total loss:0.000066
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:62, MSE: 3.6027726309839636e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:63, lr:0.009168, total loss:0.000063
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:63, MSE: 3.335906149004586e-05
+2025-06-01 23:22 - function:Train - INFO - [Test] MSE: 0.00037557, MAE: 0.015513, MAPE: 0.016710, RMSE: 0.019380
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:64, lr:0.009117, total loss:0.000065
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:64, MSE: 3.2449152058688924e-05
+2025-06-01 23:22 - function:Train - INFO - [Test] MSE: 0.00037661, MAE: 0.015254, MAPE: 0.016455, RMSE: 0.019406
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:65, lr:0.009064, total loss:0.000065
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:65, MSE: 3.514288255246356e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:66, lr:0.009010, total loss:0.000070
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:66, MSE: 5.0207727326778695e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:67, lr:0.008955, total loss:0.000067
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:67, MSE: 3.446489427005872e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:68, lr:0.008898, total loss:0.000061
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:68, MSE: 4.4139706005807966e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:69, lr:0.008841, total loss:0.000066
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:69, MSE: 3.506753273541108e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:70, lr:0.008782, total loss:0.000060
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:70, MSE: 3.322351403767243e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:71, lr:0.008721, total loss:0.000060
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:71, MSE: 3.276225470472127e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:72, lr:0.008660, total loss:0.000058
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:72, MSE: 3.5244836908532307e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:73, lr:0.008597, total loss:0.000061
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:73, MSE: 3.210708746337332e-05
+2025-06-01 23:22 - function:Train - INFO - [Test] MSE: 0.00036241, MAE: 0.015381, MAPE: 0.016536, RMSE: 0.019037
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:74, lr:0.008533, total loss:0.000060
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:74, MSE: 3.188970731571317e-05
+2025-06-01 23:22 - function:Train - INFO - [Test] MSE: 0.00038203, MAE: 0.015782, MAPE: 0.016997, RMSE: 0.019546
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:75, lr:0.008467, total loss:0.000062
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:75, MSE: 3.2536765502300113e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:76, lr:0.008401, total loss:0.000058
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:76, MSE: 3.765931251109578e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:77, lr:0.008334, total loss:0.000059
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:77, MSE: 3.892085078405216e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:78, lr:0.008265, total loss:0.000061
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:78, MSE: 3.753319469979033e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:79, lr:0.008195, total loss:0.000059
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:79, MSE: 3.3167281799251214e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:80, lr:0.008125, total loss:0.000059
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:80, MSE: 3.168881812598556e-05
+2025-06-01 23:22 - function:Train - INFO - [Test] MSE: 0.00038383, MAE: 0.015896, MAPE: 0.017122, RMSE: 0.019592
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:81, lr:0.008053, total loss:0.000060
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:81, MSE: 3.17232588713523e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:82, lr:0.007980, total loss:0.000062
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:82, MSE: 3.7403493479359895e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:83, lr:0.007906, total loss:0.000055
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:83, MSE: 3.150496559101157e-05
+2025-06-01 23:22 - function:Train - INFO - [Test] MSE: 0.00035231, MAE: 0.015484, MAPE: 0.016624, RMSE: 0.018770
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:84, lr:0.007832, total loss:0.000058
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:84, MSE: 3.59201330866199e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:85, lr:0.007756, total loss:0.000059
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:85, MSE: 3.13850941893179e-05
+2025-06-01 23:22 - function:Train - INFO - [Test] MSE: 0.00032519, MAE: 0.014565, MAPE: 0.015649, RMSE: 0.018033
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:86, lr:0.007680, total loss:0.000058
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:86, MSE: 3.347684832988307e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:87, lr:0.007602, total loss:0.000057
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:87, MSE: 3.5231892979936674e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:88, lr:0.007524, total loss:0.000058
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:88, MSE: 3.096641739830375e-05
+2025-06-01 23:22 - function:Train - INFO - [Test] MSE: 0.00032113, MAE: 0.014507, MAPE: 0.015565, RMSE: 0.017920
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:89, lr:0.007445, total loss:0.000055
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:89, MSE: 3.068134901695885e-05
+2025-06-01 23:22 - function:Train - INFO - [Test] MSE: 0.00032600, MAE: 0.014930, MAPE: 0.015982, RMSE: 0.018056
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:90, lr:0.007365, total loss:0.000055
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:90, MSE: 3.260230732848868e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:91, lr:0.007284, total loss:0.000055
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:91, MSE: 3.1147275876719505e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:92, lr:0.007203, total loss:0.000055
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:92, MSE: 3.5187160392524675e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:93, lr:0.007121, total loss:0.000053
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:93, MSE: 3.0450320991803892e-05
+2025-06-01 23:22 - function:Train - INFO - [Test] MSE: 0.00031427, MAE: 0.014763, MAPE: 0.015794, RMSE: 0.017728
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:94, lr:0.007038, total loss:0.000054
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:94, MSE: 2.9114145945641212e-05
+2025-06-01 23:22 - function:Train - INFO - [Test] MSE: 0.00033919, MAE: 0.015364, MAPE: 0.016464, RMSE: 0.018417
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:95, lr:0.006954, total loss:0.000054
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:95, MSE: 3.3982618333538994e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:96, lr:0.006870, total loss:0.000054
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:96, MSE: 3.168356852256693e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:97, lr:0.006785, total loss:0.000052
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:97, MSE: 2.9532900953199714e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:98, lr:0.006700, total loss:0.000052
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:98, MSE: 3.192574513377622e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:99, lr:0.006614, total loss:0.000052
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:99, MSE: 3.4140855859732255e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:100, lr:0.006528, total loss:0.000054
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:100, MSE: 3.0109087674645707e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:101, lr:0.006441, total loss:0.000053
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:101, MSE: 3.884327452396974e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:102, lr:0.006354, total loss:0.000054
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:102, MSE: 3.1448878871742636e-05
+2025-06-01 23:22 - function:Train - INFO - [Train] epoch:103, lr:0.006266, total loss:0.000053
+2025-06-01 23:22 - function:Train - INFO - [Valid] epoch:103, MSE: 2.8586988264578395e-05
+2025-06-01 23:23 - function:Train - INFO - [Test] MSE: 0.00031156, MAE: 0.014790, MAPE: 0.015813, RMSE: 0.017651
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:104, lr:0.006178, total loss:0.000049
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:104, MSE: 2.9614657250931486e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:105, lr:0.006089, total loss:0.000052
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:105, MSE: 3.064381598960608e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:106, lr:0.006000, total loss:0.000051
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:106, MSE: 3.0640785553259775e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:107, lr:0.005911, total loss:0.000049
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:107, MSE: 2.9064709451631643e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:108, lr:0.005822, total loss:0.000051
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:108, MSE: 2.9991304472787306e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:109, lr:0.005732, total loss:0.000052
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:109, MSE: 2.973599112010561e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:110, lr:0.005642, total loss:0.000052
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:110, MSE: 2.8803933673771098e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:111, lr:0.005552, total loss:0.000052
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:111, MSE: 3.145819209748879e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:112, lr:0.005462, total loss:0.000050
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:112, MSE: 2.9122904379619285e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:113, lr:0.005372, total loss:0.000050
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:113, MSE: 2.7554498956305906e-05
+2025-06-01 23:23 - function:Train - INFO - [Test] MSE: 0.00032431, MAE: 0.015222, MAPE: 0.016260, RMSE: 0.018009
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:114, lr:0.005281, total loss:0.000049
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:114, MSE: 3.1793439120519906e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:115, lr:0.005191, total loss:0.000051
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:115, MSE: 3.225723412469961e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:116, lr:0.005100, total loss:0.000048
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:116, MSE: 2.8353808374959044e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:117, lr:0.005009, total loss:0.000048
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:117, MSE: 3.0466999305645004e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:118, lr:0.004919, total loss:0.000048
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:118, MSE: 2.9162642022129148e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:119, lr:0.004828, total loss:0.000050
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:119, MSE: 3.792457573581487e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:120, lr:0.004738, total loss:0.000050
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:120, MSE: 2.997546107508242e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:121, lr:0.004648, total loss:0.000050
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:121, MSE: 2.855011734936852e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:122, lr:0.004558, total loss:0.000049
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:122, MSE: 2.9060769520583563e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:123, lr:0.004468, total loss:0.000048
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:123, MSE: 2.699279139051214e-05
+2025-06-01 23:23 - function:Train - INFO - [Test] MSE: 0.00030604, MAE: 0.014814, MAPE: 0.015805, RMSE: 0.017494
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:124, lr:0.004378, total loss:0.000047
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:124, MSE: 2.7294741812511347e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:125, lr:0.004289, total loss:0.000047
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:125, MSE: 2.959434459626209e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:126, lr:0.004200, total loss:0.000046
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:126, MSE: 2.826081072271336e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:127, lr:0.004111, total loss:0.000048
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:127, MSE: 2.881484579120297e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:128, lr:0.004022, total loss:0.000047
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:128, MSE: 2.979830969707109e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:129, lr:0.003934, total loss:0.000046
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:129, MSE: 2.9994675060152076e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:130, lr:0.003846, total loss:0.000047
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:130, MSE: 2.974659582832828e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:131, lr:0.003759, total loss:0.000046
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:131, MSE: 2.7598045562626794e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:132, lr:0.003672, total loss:0.000045
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:132, MSE: 3.372159699210897e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:133, lr:0.003586, total loss:0.000045
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:133, MSE: 3.171242860844359e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:134, lr:0.003500, total loss:0.000046
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:134, MSE: 2.7246145691606216e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:135, lr:0.003415, total loss:0.000045
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:135, MSE: 2.752867112576496e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:136, lr:0.003330, total loss:0.000045
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:136, MSE: 2.8658010705839843e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:137, lr:0.003246, total loss:0.000046
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:137, MSE: 2.814302388287615e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:138, lr:0.003162, total loss:0.000045
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:138, MSE: 3.0192215490387753e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:139, lr:0.003079, total loss:0.000047
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:139, MSE: 2.7009529731003568e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:140, lr:0.002997, total loss:0.000045
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:140, MSE: 2.666279578988906e-05
+2025-06-01 23:23 - function:Train - INFO - [Test] MSE: 0.00031845, MAE: 0.015224, MAPE: 0.016223, RMSE: 0.017845
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:141, lr:0.002916, total loss:0.000046
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:141, MSE: 2.885061076085549e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:142, lr:0.002835, total loss:0.000047
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:142, MSE: 2.676931762835011e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:143, lr:0.002755, total loss:0.000046
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:143, MSE: 2.7356019927538e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:144, lr:0.002676, total loss:0.000046
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:144, MSE: 2.740301533776801e-05
+2025-06-01 23:23 - function:Train - INFO - [Train] epoch:145, lr:0.002598, total loss:0.000043
+2025-06-01 23:23 - function:Train - INFO - [Valid] epoch:145, MSE: 2.808009594446048e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:146, lr:0.002520, total loss:0.000047
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:146, MSE: 3.5378761822357774e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:147, lr:0.002444, total loss:0.000047
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:147, MSE: 2.742222568485886e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:148, lr:0.002368, total loss:0.000045
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:148, MSE: 2.8222031687619165e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:149, lr:0.002294, total loss:0.000045
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:149, MSE: 2.7612562917056493e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:150, lr:0.002220, total loss:0.000046
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:150, MSE: 2.640231468831189e-05
+2025-06-01 23:24 - function:Train - INFO - [Test] MSE: 0.00029399, MAE: 0.014562, MAPE: 0.015498, RMSE: 0.017146
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:151, lr:0.002147, total loss:0.000045
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:151, MSE: 2.7784588382928632e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:152, lr:0.002075, total loss:0.000046
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:152, MSE: 2.854112426575739e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:153, lr:0.002005, total loss:0.000045
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:153, MSE: 2.618516009533778e-05
+2025-06-01 23:24 - function:Train - INFO - [Test] MSE: 0.00029094, MAE: 0.014437, MAPE: 0.015379, RMSE: 0.017057
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:154, lr:0.001935, total loss:0.000043
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:154, MSE: 2.6225741748930886e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:155, lr:0.001866, total loss:0.000042
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:155, MSE: 2.6744852220872417e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:156, lr:0.001799, total loss:0.000043
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:156, MSE: 2.7485979444463737e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:157, lr:0.001733, total loss:0.000045
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:157, MSE: 2.8049755201209337e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:158, lr:0.001667, total loss:0.000043
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:158, MSE: 2.6174493541475385e-05
+2025-06-01 23:24 - function:Train - INFO - [Test] MSE: 0.00030840, MAE: 0.014958, MAPE: 0.015933, RMSE: 0.017561
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:159, lr:0.001603, total loss:0.000044
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:159, MSE: 2.715229675231967e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:160, lr:0.001540, total loss:0.000041
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:160, MSE: 2.6646041078493e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:161, lr:0.001479, total loss:0.000043
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:161, MSE: 2.863340159819927e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:162, lr:0.001418, total loss:0.000043
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:162, MSE: 2.6725463612820022e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:163, lr:0.001359, total loss:0.000043
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:163, MSE: 2.701320408959873e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:164, lr:0.001302, total loss:0.000041
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:164, MSE: 2.629533628351055e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:165, lr:0.001245, total loss:0.000044
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:165, MSE: 2.578587009338662e-05
+2025-06-01 23:24 - function:Train - INFO - [Test] MSE: 0.00029611, MAE: 0.014649, MAPE: 0.015590, RMSE: 0.017208
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:166, lr:0.001190, total loss:0.000041
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:166, MSE: 2.5510225896141492e-05
+2025-06-01 23:24 - function:Train - INFO - [Test] MSE: 0.00029639, MAE: 0.014644, MAPE: 0.015590, RMSE: 0.017216
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:167, lr:0.001136, total loss:0.000045
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:167, MSE: 2.6473453544895165e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:168, lr:0.001083, total loss:0.000043
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:168, MSE: 2.936378041340504e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:169, lr:0.001032, total loss:0.000043
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:169, MSE: 2.681581645447295e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:170, lr:0.000982, total loss:0.000042
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:170, MSE: 2.5994624593295157e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:171, lr:0.000934, total loss:0.000044
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:171, MSE: 2.7240552299190313e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:172, lr:0.000887, total loss:0.000041
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:172, MSE: 2.6905185222858563e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:173, lr:0.000841, total loss:0.000042
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:173, MSE: 2.6045510821859352e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:174, lr:0.000797, total loss:0.000041
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:174, MSE: 2.5661363906692713e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:175, lr:0.000755, total loss:0.000042
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:175, MSE: 2.561794826760888e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:176, lr:0.000714, total loss:0.000041
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:176, MSE: 2.5981153157772496e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:177, lr:0.000674, total loss:0.000042
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:177, MSE: 2.6674013497540727e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:178, lr:0.000636, total loss:0.000042
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:178, MSE: 2.5903065761667676e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:179, lr:0.000599, total loss:0.000041
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:179, MSE: 2.5632996766944416e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:180, lr:0.000564, total loss:0.000041
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:180, MSE: 2.5602936148061417e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:181, lr:0.000531, total loss:0.000040
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:181, MSE: 2.5756340619409457e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:182, lr:0.000499, total loss:0.000042
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:182, MSE: 2.6792456992552616e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:183, lr:0.000469, total loss:0.000042
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:183, MSE: 2.6724786948761903e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:184, lr:0.000440, total loss:0.000040
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:184, MSE: 2.5906791051966138e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:185, lr:0.000413, total loss:0.000041
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:185, MSE: 2.5613666366552934e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:186, lr:0.000387, total loss:0.000042
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:186, MSE: 2.6097037334693596e-05
+2025-06-01 23:24 - function:Train - INFO - [Train] epoch:187, lr:0.000363, total loss:0.000042
+2025-06-01 23:24 - function:Train - INFO - [Valid] epoch:187, MSE: 2.6304125640308484e-05
+2025-06-01 23:24 - function:Train - INFO - early stop at epoch 187

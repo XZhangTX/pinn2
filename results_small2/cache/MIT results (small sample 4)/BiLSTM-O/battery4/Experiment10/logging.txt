@@ -1,0 +1,46 @@
+data path:
+['data/MIT data\\2017-05-12\\2017-05-12_battery-1.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-11.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-12.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-13.csv']
+data path:
+['data/MIT data\\2017-05-12\\2017-05-12_battery-10.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-15.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-20.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-25.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-30.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-35.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-40.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-45.csv', 'data/MIT data\\2017-05-12\\2017-05-12_battery-5.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-15.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-20.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-25.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-30.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-35.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-40.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-45.csv', 'data/MIT data\\2017-06-30\\2017-06-30_battery-5.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-10.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-15.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-25.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-30.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-40.csv', 'data/MIT data\\2018-04-12\\2018-04-12_battery-45.csv']
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:001, data loss:0.226351
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:001, data loss:0.035669
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:002, data loss:0.010466
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:002, data loss:0.003100
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:003, data loss:0.003349
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:003, data loss:0.000484
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:004, data loss:0.002988
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:004, data loss:0.000424
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:005, data loss:0.002977
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:005, data loss:0.000685
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:006, data loss:0.003664
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:006, data loss:0.000468
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:007, data loss:0.002488
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:007, data loss:0.000246
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:008, data loss:0.002330
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:008, data loss:0.000201
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:009, data loss:0.002216
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:009, data loss:0.000847
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:010, data loss:0.002288
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:010, data loss:0.000177
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:011, data loss:0.002212
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:011, data loss:0.001580
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:012, data loss:0.002670
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:012, data loss:0.000253
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:013, data loss:0.002107
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:013, data loss:0.000963
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:014, data loss:0.002054
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:014, data loss:0.000551
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:015, data loss:0.002000
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:015, data loss:0.000197
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:016, data loss:0.001798
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:016, data loss:0.000312
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:017, data loss:0.001713
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:017, data loss:0.000378
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:018, data loss:0.001853
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:018, data loss:0.001139
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:019, data loss:0.002675
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:019, data loss:0.001591
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:020, data loss:0.001813
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:020, data loss:0.000837
+2025-05-30 03:10 - function:train_one_epoch - INFO - [Train] epoch:021, data loss:0.001651
+2025-05-30 03:10 - function:valid - INFO - [Valid] epoch:021, data loss:0.000667

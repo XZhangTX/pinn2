@@ -1,0 +1,48 @@
+data path:
+['data/XJTU data\\Sim_satellite_battery-1.csv', 'data/XJTU data\\Sim_satellite_battery-2.csv', 'data/XJTU data\\Sim_satellite_battery-3.csv']
+data path:
+['data/XJTU data\\Sim_satellite_battery-4.csv', 'data/XJTU data\\Sim_satellite_battery-8.csv']
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:001, data loss:0.322125
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:001, data loss:0.027353
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:002, data loss:0.092407
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:002, data loss:0.013449
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:003, data loss:0.038217
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:003, data loss:0.029311
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:004, data loss:0.034918
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:004, data loss:0.003472
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:005, data loss:0.025592
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:005, data loss:0.004883
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:006, data loss:0.019551
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:006, data loss:0.004257
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:007, data loss:0.016682
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:007, data loss:0.001067
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:008, data loss:0.015183
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:008, data loss:0.000953
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:009, data loss:0.012194
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:009, data loss:0.000628
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:010, data loss:0.010214
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:010, data loss:0.000832
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:011, data loss:0.009078
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:011, data loss:0.000411
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:012, data loss:0.007523
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:012, data loss:0.000660
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:013, data loss:0.006041
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:013, data loss:0.000568
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:014, data loss:0.005118
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:014, data loss:0.000611
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:015, data loss:0.004161
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:015, data loss:0.000927
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:016, data loss:0.003239
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:016, data loss:0.001011
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:017, data loss:0.002718
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:017, data loss:0.000991
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:018, data loss:0.002315
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:018, data loss:0.001451
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:019, data loss:0.002036
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:019, data loss:0.001134
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:020, data loss:0.001815
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:020, data loss:0.001481
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:021, data loss:0.001528
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:021, data loss:0.001338
+2023-07-10 15:50 - function:train_one_epoch - INFO - [Train] epoch:022, data loss:0.001425
+2023-07-10 15:50 - function:valid - INFO - [Valid] epoch:022, data loss:0.000936

@@ -1,0 +1,56 @@
+data path:
+['data/XJTU data\\Sim_satellite_battery-1.csv']
+data path:
+['data/XJTU data\\Sim_satellite_battery-4.csv', 'data/XJTU data\\Sim_satellite_battery-8.csv']
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:001, data loss:0.713524
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:001, data loss:0.354081
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:002, data loss:0.262747
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:002, data loss:0.065587
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:003, data loss:0.042709
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:003, data loss:0.029831
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:004, data loss:0.042099
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:004, data loss:0.096554
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:005, data loss:0.109437
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:005, data loss:0.056889
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:006, data loss:0.038772
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:006, data loss:0.005617
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:007, data loss:0.015326
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:007, data loss:0.017584
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:008, data loss:0.034716
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:008, data loss:0.032489
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:009, data loss:0.054289
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:009, data loss:0.015024
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:010, data loss:0.025097
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:010, data loss:0.002432
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:011, data loss:0.023754
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:011, data loss:0.011974
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:012, data loss:0.037070
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:012, data loss:0.017916
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:013, data loss:0.023355
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:013, data loss:0.015330
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:014, data loss:0.015319
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:014, data loss:0.005074
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:015, data loss:0.010420
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:015, data loss:0.002314
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:016, data loss:0.033176
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:016, data loss:0.004169
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:017, data loss:0.018867
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:017, data loss:0.004243
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:018, data loss:0.030884
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:018, data loss:0.003704
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:019, data loss:0.017373
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:019, data loss:0.008023
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:020, data loss:0.020803
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:020, data loss:0.009813
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:021, data loss:0.012852
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:021, data loss:0.008008
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:022, data loss:0.014642
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:022, data loss:0.004175
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:023, data loss:0.008443
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:023, data loss:0.004536
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:024, data loss:0.008733
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:024, data loss:0.006257
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:025, data loss:0.011615
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:025, data loss:0.005262
+2023-07-10 15:47 - function:train_one_epoch - INFO - [Train] epoch:026, data loss:0.010015
+2023-07-10 15:47 - function:valid - INFO - [Valid] epoch:026, data loss:0.002686
